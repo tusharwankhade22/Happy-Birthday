@@ -4,15 +4,15 @@ An interactive, story-driven birthday surprise website created for **Gayatri (26
 
 ## ✨ Scenes & Experience
 
-1. **Magical Bow & Arrow Intro** (`src/components/IntroAnimation.jsx`) — Pull and release the bow to shoot the glowing heart, triggering a particle explosion and birthday reveal banner.
-2. **Birthday Hero & Heart Tree** (`src/components/BirthdayHero.jsx`, `src/components/AnimatedHeartTree.jsx`) — Animated heart-shaped tree canopy with blooming pink, coral, and gold hearts.
-3. **Interactive Birthday Cake** (`src/components/BirthdayCake.jsx`) — Layer-by-layer cake assembly under a starry sky with a **"Make a wish 🕯️"** candle flame & confetti reveal.
-4. **Pop the Balloons** (`src/components/BalloonSurprise.jsx`) — 5 floating balloons that each pop to reveal a personalized reason.
-5. **A Walk Down Memory Lane** (`src/components/MemoryGallery.jsx`) — Swipeable / clickable Polaroid photo viewer showcasing 6 memories (`public/images/gallery-1.jpg` – `gallery-6.jpg`).
-6. **Final Love Letter** (`src/components/FinalLoveLetter.jsx`) — Golden envelope with a `G` wax seal that opens to reveal a lined handwritten-style birthday letter.
-7. **Cat Birthday Video** (`src/components/CatVideoSurprise.jsx`) — Vertical video frame decorated with party bunting and balloons, playing the embedded YouTube Short.
-8. **Final Celebration** (`src/components/FinalCelebration.jsx`) — Falling confetti finale with birthday wishes and a replay option.
-9. **Background Music** (`src/components/MusicPlayer.jsx`) — Floating music control powered by the YouTube IFrame API (starts after user interaction from `startSeconds: 60`).
+1. **Magical Bow & Arrow Intro** — Pull and release the bow to shoot the glowing heart, triggering a particle explosion and birthday reveal banner.
+2. **Birthday Hero & Heart Tree** — Animated heart-shaped tree canopy with blooming pink, coral, and gold hearts.
+3. **Interactive Birthday Cake**  — Layer-by-layer cake assembly under a starry sky with a **"Make a wish 🕯️"** candle flame & confetti reveal.
+4. **Pop the Balloons**  — 5 floating balloons that each pop to reveal a personalized reason.
+5. **A Walk Down Memory Lane** — Swipeable / clickable Polaroid photo viewer showcasing 6 memories (`public/images/gallery-1.jpg` – `gallery-6.jpg`).
+6. **Final Love Letter**  — Golden envelope with a `G` wax seal that opens to reveal a lined handwritten-style birthday letter.
+7. **Cat Birthday Video** — Vertical video frame decorated with party bunting and balloons, playing the embedded YouTube Short.
+8. **Final Celebration** — Falling confetti finale with birthday wishes and a replay option.
+9. **Background Music**  — Floating music control powered by the YouTube IFrame API (starts after user interaction from `startSeconds: 60`).
 
 ## 🛠️ Tech Stack
 
@@ -34,8 +34,6 @@ npm run dev
 npm run build
 ```
 
-> **Windows PowerShell note:** If `npm` is blocked by execution policy, use `npm.cmd install`, `npm.cmd run dev`, and `npm.cmd run build`.
-
 ## 🎨 Customization
 
 All text, memories, video links, and music settings live in `src/config/birthdayConfig.js`:
@@ -51,11 +49,9 @@ All text, memories, video links, and music settings live in `src/config/birthday
 
 ```text
 ├── public/
-│   ├── images/          # gallery-1.jpg ... gallery-6.jpg
-│   ├── music/           # Optional local MP3 fallback info
-│   └── video/           # Optional local MP4 fallback info
+│   ├── images/        
 ├── src/
-│   ├── components/      # Scene and UI components
+│   ├── components/      
 │   ├── config/
 │   │   └── birthdayConfig.js
 │   ├── App.jsx

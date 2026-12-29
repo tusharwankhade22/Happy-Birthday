@@ -130,7 +130,7 @@ export const LOVE_LETTER = {
     'May your life always be filled with happiness, endless laughter, beautiful memories, and everything your heart wishes for.',
     'Keep smiling, keep shining, and never stop being the beautiful person you are.',
     'I hope this little surprise brings a smile to your face because you truly deserve all the happiness in the world.',
-    'Once again, Happiest 24th Birthday, my favourite person! ❤️',
+    'Once again, Happiest 23th Birthday, my favourite person! ❤️',
   ],
   closing: 'With lots of love,',
   signature: 'Tushar',
